@@ -2,8 +2,11 @@ pantallas/
 design/
 *.ai
 *.png
+*.jpg
+*.jpeg
 !assets/**/*.svg
 Detalles*
+avatar-*
 .DS_Store
 Thumbs.db
 *.log
