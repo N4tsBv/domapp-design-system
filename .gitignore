@@ -1,0 +1,9 @@
+pantallas/
+design/
+*.ai
+*.png
+!assets/**/*.svg
+Detalles*
+.DS_Store
+Thumbs.db
+*.log

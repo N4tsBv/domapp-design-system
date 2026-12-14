@@ -1,0 +1,91 @@
+/* Domicilios — tokens
+   Fuente: Figma App-Domicilios, colección Tokens.
+   Primary/Normal es #E11D48.
+   La rampa rosa en Figma se llama Secondary; aquí se documenta como Support.
+   En Figma la rampa verde se llama Terciary. */
+
+:root {
+  --primary-light: #fce8ed;
+  --primary-light-hover: #fbdde4;
+  --primary-light-active: #f6b9c6;
+  --primary-normal: #e11d48;
+  --primary-normal-hover: #cb1a41;
+  --primary-normal-active: #b4173a;
+  --primary-dark: #a91636;
+  --primary-dark-hover: #87112b;
+  --primary-dark-active: #650d20;
+  --primary-darker: #4f0a19;
+
+  --support-light: #fff1f3;
+  --support-light-hover: #feeaed;
+  --support-light-active: #fed3d9;
+  --support-normal: #fb7185;
+  --support-normal-hover: #e26678;
+  --support-normal-active: #c95a6a;
+  --support-dark: #bc5564;
+  --support-dark-hover: #974450;
+  --support-dark-active: #71333c;
+  --support-darker: #58282f;
+
+  --tertiary-light: #e7f8f2;
+  --tertiary-light-hover: #dbf5ec;
+  --tertiary-light-active: #b5e9d8;
+  --tertiary-normal: #10b981;
+  --tertiary-normal-hover: #0ea774;
+  --tertiary-normal-active: #0d9467;
+  --tertiary-dark: #0c8b61;
+  --tertiary-dark-hover: #0a6f4d;
+  --tertiary-dark-active: #07533a;
+  --tertiary-darker: #06412d;
+
+  --neutral-light: #ffffff;
+  --neutral-light-hover: #fdfdfe;
+  --neutral-light-active: #f3f4f6;
+  --neutral-normal: #edeef0;
+  --neutral-normal-hover: #dbdcdd;
+  --neutral-normal-active: #c2c3c5;
+  --neutral-dark: #b6b7b9;
+  --neutral-dark-hover: #929294;
+  --neutral-dark-active: #6d6e6f;
+  --neutral-darker: #555556;
+  --neutral-darker-2: #191c1e;
+
+  --tag-bg-1: #fef3c7;
+  --tag-txt-1: #b45309;
+  --tag-bg-2: #e0f2fe;
+  --tag-txt-2: #0369a1;
+  --tag-bg-3: #dcfce7;
+  --tag-txt-3: #15803d;
+  --tag-bg-4: #f3f4f6;
+  --tag-txt-4: #374151;
+  --tag-bg-5: #d1fae5;
+  --tag-txt-5: #065f46;
+
+  --font-display: "Poppins", sans-serif;
+  --font-text: "DM Sans", sans-serif;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  --radius-pay: 8px;
+  --radius-tag: 10px;
+  --radius-input: 12px;
+  --radius-button: 16px;
+  --radius-palette: 20px;
+  --radius-card: 24px;
+  --radius-pill: 999px;
+
+  --shadow-chip: 0 1px 1px #0000000d;
+  --shadow-bar: 0 1px 4px #0000000a;
+  --shadow-nav: 0 -4px 10px #0000000a;
+  --shadow-card: 0 0 9px #e0e0e0;
+
+  --track-button: 0.6px;
+  --track-overline: 0.5px;
+  --track-order: -0.6px;
+  --track-caption: 0.4px;
+}
